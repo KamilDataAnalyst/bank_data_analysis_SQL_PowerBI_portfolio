@@ -59,8 +59,9 @@ Skupiłem się na trzech głównych obszarach:
 ## 📊 Data Model & Database Structure
 Pracowałem na relacyjnej bazie danych składającej się z trzech tabel odwzorowujących uproszczony system bankowy:
 
-* `Klienci` [Tabela Wymiaru] – zawiera unikalne, stałe profile klientów banku (1 000 wierszy).  
-  * *Kolumny:* (`klient_id`, `imie`, `nazwisko`, `miasto_rodzinne`, `data_urodzenia`, `segment_klienta`)
+- `Klienci` [Tabela Wymiaru] – zawiera unikalne, stałe profile klientów banku (1 000 wierszy).  
+  - *Kolumny:* (`klient_id`, `imie`, `nazwisko`, `miasto_rodzinne`, `data_urodzenia`, `segment_klienta`)  
+  - *Uwaga:* dane osobowe (imiona, nazwiska) są w tym projekcie fikcyjne — w realnym środowisku bankowym lepiej pokazywać samo `klient_id`, a dostęp do danych wrażliwych ograniczać m.in. przez RLS.
 * `Konta` [Tabela Wymiaru] – przechowuje informacje o rachunkach i łączy je z klientami (1 500 wierszy).  
   * *Kolumny:* (`konto_id`, `klient_id`, `typ_konta`, `waluta`, `data_otwarcia`)
 * `Transakcje` [Tabela Faktów] – zawiera historię wszystkich transakcji wykonanych przez klientów w systemie (50 000 wierszy).  
