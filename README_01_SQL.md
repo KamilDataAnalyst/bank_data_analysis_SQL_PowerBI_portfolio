@@ -498,12 +498,17 @@ ORDER BY dni_bez_aktywnosci DESC;
 
 ## 📈 Summary
 
-Projekt pozwolił przeanalizować ponad 50 000 transakcji i wyciągnąć z nich praktyczne wnioski biznesowe. W trakcie jego realizacji wykorzystałem m.in. funkcje okna, CTE, widoki oraz techniki czyszczenia danych w MS SQL Server.
+Projekt pozwolił przeanalizować łącznie 50 000 transakcji i wyciągnąć z nich praktyczne wnioski biznesowe. W trakcie jego realizacji wykorzystałem m.in. funkcje okna, CTE, widoki oraz techniki czyszczenia danych w MS SQL Server.
 
 Najważniejsze obszary analizy obejmowały:
 * **Segmentację klientów** – porównanie grup klientów oraz identyfikację najbardziej wartościowych użytkowników.
 * **Analizę zachowań transakcyjnych** – badanie metod płatności, aktywności klientów oraz zmian wydatków w czasie.
 * **Wykrywanie anomalii i potencjalnych nadużyć** – identyfikację nietypowych transakcji oraz klientów wymagających dodatkowej analizy.
+
+- **Kluczowe wnioski liczbowe:**
+  - **Skala i przychody:** 44 982 transakcje (średnia 379 zł) wśród 1 000 klientów wygenerowały 193 880 zł prowizji z kart (liderem są Katowice — 10 560 zł), przy czym 82,70% wydatków przypada na miasto rodzinne, a najwyższy obrót notuje grudzień.
+  - **Metody płatności i segmenty:** dominuje BLIK (39%) i karta (36%), a najwyższą średnią wartość transakcji osiąga segment VIP (794 zł vs 371 zł w Premium i 358 zł w Standard).
+  - **Ryzyko i retencja:** wykryto 13 podejrzanych transakcji, 2 232 odchylenia kwotowe (najwięcej w kategoriach *Paliwo i Transport* — 505 oraz *Supermarkety* — 466) i 8 klientów bez aktywności powyżej 30 dni (w tym 2 powyżej 60 dni).
 
 ---
 
