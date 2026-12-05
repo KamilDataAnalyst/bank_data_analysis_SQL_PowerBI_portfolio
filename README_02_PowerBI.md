@@ -71,6 +71,15 @@ Ta strona prezentuje analizy związane z bezpieczeństwem banku. Zawiera informa
 
 ---
 
+## 💡 Co prezentują wizualizacje:
+
+- **Rytm dnia i sezonowość:** aktywność rośnie skokowo rano (ok. 6:00–8:00), a na osi czasu widać wyraźny grudniowy pik wydatków na tle dość równego reszty roku
+- **Lokalnie vs. w trasie:** w każdym miesiącu zdecydowana większość kwot (łącznie 82,70%) zostaje w mieście rodzinnym, a w śląskim zestawieniu prowizji z kart na czele stawki są Katowice i Gliwice
+- **Kanały i segmenty:** płatności rozkładają się głównie między BLIK (39%) i kartę (36%), podczas gdy segment VIP wyraźnie odstaje średnią wartością koszyka (794 zł) od pozostałych grup
+- **Sygnały ostrzegawcze:** na widoku ryzyka najszybciej rzucają się w oczy anomalie kwotowe w kategoriach codziennych (*Paliwo i Transport*, *Supermarkety*) oraz nieliczna, ale wyraźna grupa klientów z nieaktywnością powyżej 30–60 dni
+
+---
+
 ## 🚀 Getting Started
 
 1. Pobierz plik `Bank_Analytics_Report.pbix` z repozytorium.
@@ -78,5 +87,6 @@ Ta strona prezentuje analizy związane z bezpieczeństwem banku. Zawiera informa
 3. Raport działa w trybie **Import Mode**, dlatego nie wymaga konfigurowania lokalnej bazy danych ani ponownego importowania danych.
 
 ---
+> *Uwaga: imiona i nazwiska klientów widoczne w raporcie (np. w tabeli incydentów i retencji) są fikcyjne — w realnych wdrożeniach lepiej bazować na ID klienta, a dostęp do danych wrażliwych ograniczać m.in. przez Row-Level Security (RLS) w Power BI.*
 
 *Projekt został wykonany jako element mojego portfolio Data Analyst i prezentuje umiejętności tworzenia interaktywnych raportów oraz dashboardów w Power BI na podstawie danych przygotowanych w MS SQL Server.*
